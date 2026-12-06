@@ -4,7 +4,9 @@
   "description": "cpu-bound job service for node: worker_threads pool, rest + graphql + websocket, cluster with its own load balancer",
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node src/main.js",
     "cluster": "node src/cluster.js",
@@ -14,6 +16,6 @@
   },
   "dependencies": {
     "graphql": "^16.9.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   }
 }
